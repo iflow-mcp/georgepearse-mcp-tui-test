@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-tui-test"
+name = "iflow-mcp_georgepearse-mcp-tui-test"
 version = "0.2.0"
 description = "MCP server for testing Terminal User Interfaces - like Playwright for TUI applications"
 readme = "README.md"
@@ -20,3 +20,6 @@ Repository = "https://github.com/GeorgePearse/mcp-tui-test"
 
 [project.scripts]
 mcp-tui-test = "server:mcp.run"
+
+[tool.setuptools]
+py-modules = ["server"]
